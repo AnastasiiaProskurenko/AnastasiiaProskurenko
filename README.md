@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hi, I'm Anastasiia Proskurenko 👋
 
-<!--
-**AnastasiiaProskurenko/AnastasiiaProskurenko** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Python Developer focused on backend development.
 
-Here are some ideas to get you started:
+## Technologies
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python
+- Django
+- Django REST Framework
+- MySQL
+- MongoDB
+- Git & GitHub
+- REST API
+- JWT Authentication
+
+## Featured Projects
+
+### 🚀 Rental Booking Platform
+Django REST API for property rental and booking management.
+
+**Features:**
+- JWT Authentication
+- User Management
+- Listings
+- Bookings
+- Reviews
+- Notifications
+- Analytics
+
+### 🎬 Movie Search System
+Python console application for searching movies in MySQL with logging to MongoDB.
+
+**Features:**
+- Search by title, year, genre, actor
+- Pagination
+- Search analytics
+- Popular searches
+- Recent searches
+
+## Currently Learning
+
+- Advanced Django
+- Software Architecture
+- Testing
+- Docker
